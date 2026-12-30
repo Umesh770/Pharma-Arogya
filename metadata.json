@@ -1,0 +1,6 @@
+{
+  "name": "Aarogya Pharmacy",
+  "description": "A professional pharmacy website demonstration showcasing medicine catalogue browsing, compliance information, contact details, and a demo admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
